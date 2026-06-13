@@ -1,0 +1,13 @@
+<resources>
+    <!-- Основная тема приложения -->
+    <style name="Theme.MedicApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blue_splash</item>
+        <item name="colorPrimaryVariant">@color/blue_splash</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <!-- Тема для экрана загрузки -->
+    <style name="Theme.MedicApp.Splash" parent="Theme.MedicApp">
+        <item name="android:windowBackground">@drawable/background_splash</item>
+    </style>
+</resources>
