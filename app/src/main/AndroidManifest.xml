@@ -9,6 +9,18 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.MedicApp">
+        <activity
+            android:name=".LoginActivityNew"
+            android:exported="false" />
+        <activity
+            android:name=".CodeEmailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CreatePasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CreateCardActivity"
+            android:exported="false" />
 
         <!-- Стартовый экран (Splash) -->
         <activity
