@@ -1,5 +1,6 @@
 package com.example.medicapp;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.text.Editable;
 import android.text.TextWatcher;
@@ -45,8 +46,8 @@ public class CreateCardActivity extends AppCompatActivity {
         // Обработчик кнопки
         btnContinue.setOnClickListener(v -> {
             Toast.makeText(this, "Карта добавлена!", Toast.LENGTH_SHORT).show();
-            // Здесь можно добавить переход на главный экран
-            // finish();
+            startActivity(new Intent(this, AnalysesActivity.class));
+            finish();
         });
     }
 
